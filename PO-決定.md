@@ -365,3 +365,17 @@ Q34（到貨通知的送出方式）仍待確認，屬於規格書列為「建�
 | 4.6 確認收貨 | 訂單完成時刊登變成已售出 | Q10 |
 | 新 Story（Epic 5） | 管理員在後台推進物流狀態，並留下操作紀錄 | F4 |
 | 6.2 裁決爭議 | 依刊登照片與爭議的原因、證據裁決；買家有理時刊登變成已下架；賣家有理時刊登變成已售出 | Q29、F3、Q10 |
+
+## 2026-11-10 技術工作審查
+
+### Q35 技術棧決策文件位置
+
+PO（`cm4578`）指定 [#7](https://github.com/cm4578/SE-2026/issues/7) 的正式文件放在 GitHub Wiki 的「技術棧決策」頁。PO 採用 AI 建議，由 `README.md`、`AGENTS.md` 目錄表與 `docs/agile-ai-workflow.md` 專案資訊表各放一行「Python Django 全端」與頁面連結，並在流程文件「紀錄放在哪裡」的 Wiki 列補上「技術棧決策」。決策頁應交代對 [#8](https://github.com/cm4578/SE-2026/issues/8) 骨架與 UML 架構圖的影響。Python 與 Django 版本、資料庫、套件管理方式及前端做法由團隊在 #8 開工前定案，尚未決定的項目先標「待定」。
+
+### Q36 Django 骨架的啟動驗證
+
+PO（`cm4578`）採用 AI 建議，保留 [#8](https://github.com/cm4578/SE-2026/issues/8) 驗收條件 2。從乾淨的 repo 依 `README.md` 安裝相依套件、啟動開發伺服器，並在瀏覽器看到 Django 預設歡迎頁。測試工具設定留待後續工作。
+
+### Q37 Django 骨架的本機檔案排除
+
+PO（`cm4578`）採用 AI 建議，保留 [#8](https://github.com/cm4578/SE-2026/issues/8) 驗收條件 3。`.gitignore` 排除實際使用的本機虛擬環境、Python 快取，以及採用檔案型資料庫時產生的本機資料庫檔。具體項目依 [#7](https://github.com/cm4578/SE-2026/issues/7) 記錄的選型。
