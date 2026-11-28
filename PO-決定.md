@@ -787,3 +787,9 @@ PO 明確委由實作團隊選定建立方式。 [#28 補審紀錄](https://gith
 [#11](https://github.com/cm4578/SE-2026/issues/11) 沿用 `config/settings.py` 目前的 console backend 驗收：驗證信印在終端機，不實際寄出。驗收條件 1 的「寄送驗證連結」與驗收條件 7 的「寄出新連結」，以終端機印出的信件內容確認。
 
 問題見 [#48 Sprint Planning 討論](https://github.com/cm4578/SE-2026/issues/48#issuecomment-7236784026)。
+
+### Q70 Email 比對不分大小寫
+
+補充 [Q2](https://github.com/cm4578/SE-2026/wiki/PO-%E6%B1%BA%E5%AE%9A#q2-email-%E8%A8%BB%E5%86%8A%E5%94%AF%E4%B8%80%E6%80%A7) 的「同一個 Email」。註冊與登入比對 Email 時不分大小寫：已有 `Alice@example.com` 時，`alice@example.com` 視為同一個 Email，不能再註冊（[#11](https://github.com/cm4578/SE-2026/issues/11) 驗收條件 5），登入時也不分大小寫。Gmail 忽略 `@` 前面的點這類個別信箱服務的規則，平台不比照。
+
+問題見 [#48 回覆全組待確認事項](https://github.com/cm4578/SE-2026/issues/48#issuecomment-7238253224)。
