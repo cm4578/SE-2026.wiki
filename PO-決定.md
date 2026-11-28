@@ -786,4 +786,4 @@ PO 明確委由實作團隊選定建立方式。 [#28 補審紀錄](https://gith
 
 [#11](https://github.com/cm4578/SE-2026/issues/11) 沿用 `config/settings.py` 目前的 console backend 驗收：驗證信印在終端機，不實際寄出。驗收條件 1 的「寄送驗證連結」與驗收條件 7 的「寄出新連結」，以終端機印出的信件內容確認。
 
-PO（`cm4578`）自己回答。問題見 [#48 Sprint Planning 討論](https://github.com/cm4578/SE-2026/issues/48#issuecomment-7236784026)。
+問題見 [#48 Sprint Planning 討論](https://github.com/cm4578/SE-2026/issues/48#issuecomment-7236784026)。
