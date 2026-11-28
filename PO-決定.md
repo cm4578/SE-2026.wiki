@@ -779,3 +779,11 @@ PO 明確委由實作團隊選定建立方式。 [#28 補審紀錄](https://gith
 | 36 | [#36.1](https://github.com/cm4578/SE-2026/issues/36#issuecomment-6744384365) 裁決時是否要填寫理由？買賣雙方在哪裡看到裁決結果？ | 理由必填。雙方在該筆訂單詳情查看結果與理由。 [Q47](#q47-裁決理由與訂單詳情) [補審回覆](https://github.com/cm4578/SE-2026/issues/36#issuecomment-6762080863) |
 | 37 | [#37.1](https://github.com/cm4578/SE-2026/issues/37#issuecomment-6744385923) 交易對方已刪除帳號時，是否仍可評價？ | 可以，仍須符合原資格、期限及每筆一次限制。 [Q50](#q50-對方刪除帳號後的評價) [補審回覆](https://github.com/cm4578/SE-2026/issues/37#issuecomment-6762081158) |
 | 38 | [#38.1](https://github.com/cm4578/SE-2026/issues/38#issuecomment-6744387422) 「有效的星等評價」指什麼？是否所有已送出的評價都算？ | 所有依 #37 成功送出的星等均納入平均，含已刪除帳號相關的保留及新增評價。 [Q50](#q50-對方刪除帳號後的評價)、[Q51](#q51-有效評價與平均星等) [補審回覆](https://github.com/cm4578/SE-2026/issues/38#issuecomment-6762081190) |
+
+## 2026-11-28 Sprint 4 Planning
+
+### Q69 Email 驗證信的驗收方式
+
+[#11](https://github.com/cm4578/SE-2026/issues/11) 沿用 `config/settings.py` 目前的 console backend 驗收：驗證信印在終端機，不實際寄出。驗收條件 1 的「寄送驗證連結」與驗收條件 7 的「寄出新連結」，以終端機印出的信件內容確認。
+
+PO（`cm4578`）自己回答。問題見 [#48 Sprint Planning 討論](https://github.com/cm4578/SE-2026/issues/48#issuecomment-7236784026)。
