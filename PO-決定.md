@@ -793,3 +793,17 @@ PO 明確委由實作團隊選定建立方式。 [#28 補審紀錄](https://gith
 補充 [Q2](https://github.com/cm4578/SE-2026/wiki/PO-%E6%B1%BA%E5%AE%9A#q2-email-%E8%A8%BB%E5%86%8A%E5%94%AF%E4%B8%80%E6%80%A7) 的「同一個 Email」。註冊與登入比對 Email 時不分大小寫：已有 `Alice@example.com` 時，`alice@example.com` 視為同一個 Email，不能再註冊（[#11](https://github.com/cm4578/SE-2026/issues/11) 驗收條件 5），登入時也不分大小寫。Gmail 忽略 `@` 前面的點這類個別信箱服務的規則，平台不比照。
 
 問題見 [#48 回覆全組待確認事項](https://github.com/cm4578/SE-2026/issues/48#issuecomment-7238253224)。
+
+## 2026-11-30 PR #53 審查
+
+### Q71 開發檢查與更新紀錄工具
+
+[#52](https://github.com/cm4578/SE-2026/issues/52) 的範圍加入 `GaoJie0648` 在 [PR #53](https://github.com/cm4578/SE-2026/pull/53) 實作時新增的三項工具，選型與版本記在[技術棧決策](https://github.com/cm4578/SE-2026/wiki/技術棧決策)：
+
+- lint 與格式化：Ruff、djLint、Prettier。`npm run lint` 只檢查，`npm run format` 套用格式。
+- CI：PR 開到 `develop`、`main`，或推送到這兩條分支時，用 GitHub Actions 執行 lint、建置、Django 系統檢查、migration 檢查與測試。
+- git-cliff：依 commit 訊息產生更新紀錄。只在 release 分支手動產生 `CHANGELOG.md` 草稿，由人核對後 commit；版號仍依 `docs/GITFLOW.md` 第 7 節由人決定。README 要補上它的用途說明。
+
+lint 與 CI 是 PO 採用 AI 建議；git-cliff 由 PO 了解用途後決定採用。
+
+問題見 [PR #53 審查](https://github.com/cm4578/SE-2026/pull/53#pullrequestreview-6112536997)。
