@@ -873,3 +873,24 @@ PO 決定。太短、太常見與和 Email 太像的訊息是 PO 採用 AI 建�
 桌面版登入後的導覽列，在 [#15](https://github.com/cm4578/SE-2026/issues/15) 加上「發布刊登」按鈕之前會比訪客時矮，先不處理。
 
 PO 決定。空白欄位的訊息與已登入時直接轉走，是 PO 採用 AI 建議。
+
+
+## 2026-12-02 PR #51 審查
+
+### Q81 Daily 由排程先貼、SM 事後確認
+
+[#50](https://github.com/cm4578/SE-2026/issues/50) 的排程在 Sprint 第 2、4、6 天台北時間 09:17 左右，依看板、分支與 PR 整理 Daily，直接貼到本期 Sprint 紀錄 Issue。SM 看過後回覆「已確認」並補上阻礙，內容有錯時在回覆中更正。取代 `docs/agile-ai-workflow.md` 原本「SM 請 AI 摘要、校正後才貼」的步驟。
+
+排程不使用 AI，只讀取看板、分支與 PR，不移動卡片，也不改 Issue 與 PR。AGENTS.md 第 6 點「禁止無人值守的流程」以這個排程為唯一例外。
+
+PO 採用 AI 建議，選項由 PR #51 審查提出。待 `GaoJie0648` 在 PR #51 確認同意。Sprint 第 2、4、6 天是 PO 在 11/28 決定。
+
+問題見 [PR #51 審查](https://github.com/cm4578/SE-2026/pull/51#pullrequestreview-6153607754)第 2 點。
+
+### Q82 #50 直接進 In review
+
+[#50](https://github.com/cm4578/SE-2026/issues/50) 是 PO 請 AI 起草的技術工作，還在 AI Draft 時就開了分支與 [PR #51](https://github.com/cm4578/SE-2026/pull/51)。PO 審查 #50 後，為了加快流程，直接在 PR #51 的 Development 連結 #50，卡片從 AI Draft 移到 In review，不經過 Backlog 與 Ready。Sprint 設為 Sprint 4，因為工作在 Sprint 4 完成；Sprint Review 時還沒驗收的話，照流程排進 Sprint 5。
+
+依 AGENTS.md 第 1 點，PO 起草的 Story 要先由另一位組員審查並留言，Sprint 範圍由團隊決定，這兩點請 `GaoJie0648` 在 PR #51 回覆。
+
+PO 決定。AI 原本建議先補走 Backlog 與 Ready、排 Sprint 5，PO 都未採用。
