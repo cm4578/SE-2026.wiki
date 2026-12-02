@@ -894,3 +894,11 @@ PO 採用 AI 建議，選項由 PR #51 審查提出。待 `GaoJie0648` 在 PR #5
 依 AGENTS.md 第 1 點，PO 起草的 Story 要先由另一位組員審查並留言，Sprint 範圍由團隊決定，這兩點請 `GaoJie0648` 在 PR #51 回覆。
 
 PO 決定。AI 原本建議先補走 Backlog 與 Ready、排 Sprint 5，PO 都未採用。
+
+### Q83 #51 合併後就發布 v0.1.0
+
+[#50](https://github.com/cm4578/SE-2026/issues/50) 的 Daily 排程與「Sprint 紀錄」Issue 範本要在預設分支 `main` 上才會生效，但 `main` 目前只有 Initial commit，從來沒有發布過。PO 決定 [PR #51](https://github.com/cm4578/SE-2026/pull/51) 合併到 `develop` 後就開 release 發布，不等 Sprint Review，版本號定為 `v0.1.0`。這次發布會把當時 `develop` 上的內容全部放進 `main`。
+
+要趕上 12/05（Sprint 5 第 2 天）09:17 的第一次自動貼文，#51 與 release 的 PR 都要在 12/04 晚上前合併。release 的 PR 由 `GaoJie0648` 核准並合併。
+
+PO 在 12/03 決定。AI 原本建議等 Sprint 4 Review（12/03）再發布，PO 說明顧慮是排程不能馬上用之後，AI 改建議 #51 合併後就發布，PO 採用。版本號採用 AI 建議：GITFLOW 第 7 節的「繳交前的里程碑」從 `v0.1.0` 開始，`main` 也還沒有任何 tag。
