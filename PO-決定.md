@@ -902,3 +902,15 @@ PO 決定。AI 原本建議先補走 Backlog 與 Ready、排 Sprint 5，PO 都�
 要趕上 12/05（Sprint 5 第 2 天）09:17 的第一次自動貼文，#51 與 release 的 PR 都要在 12/04 晚上前合併。release 的 PR 由 `GaoJie0648` 核准並合併。
 
 PO 在 12/03 決定。AI 原本建議等 Sprint 4 Review（12/03）再發布，PO 說明顧慮是排程不能馬上用之後，AI 改建議 #51 合併後就發布，PO 採用。版本號採用 AI 建議：GITFLOW 第 7 節的「繳交前的里程碑」從 `v0.1.0` 開始，`main` 也還沒有任何 tag。
+
+## 2026-12-03 PR #51 複查
+
+### Q84 Daily 的更正可以用 AI
+
+[Q81](#q81-daily-由排程先貼sm-事後確認) 的排程貼出 Daily 後，由 SM 確認內容。有錯或需要修正時，可以請 AI 起草更正，也可以人工寫，只要 SM 最後確認沒問題即可。更正寫在回覆中，不改排程的留言。排程本身仍然不使用 AI。
+
+`docs/agile-ai-workflow.md`「AI 使用範圍」表原本的「摘要 Daily」改成「起草 Daily 的更正」，Daily 的步驟也一起改。
+
+PO 在 12/03 回答。表格的改法是 AI 依 PO 的回答整理（AI 解讀），經 PO 確認。待 `GaoJie0648` 在 PR #51 確認同意。
+
+問題見 [PR #51 複查](https://github.com/cm4578/SE-2026/pull/51#pullrequestreview-6155231967)第 6 點。
