@@ -965,12 +965,14 @@ PO 決定。作法由 `GaoJie0648` 提出。
 
 PO 在 12/03 回答。第 1、2 點是 PO 決定，第 3 點是 AI 提議、經 PO 採用。問題見 [#59](https://github.com/cm4578/SE-2026/issues/59) 的待確認問題。
 
-## 2026-12-04
+## 2026-12-04 Sprint 5 Planning
 
 ### Q91 Sprint 5 改列後續延伸的驗收條件
 
-下列驗收條件改列「後續延伸」，由對應的 Story 實作與驗收，#21、#22 不驗收，比照 #18 的作法。驗收條件的編號不變。
+下列驗收條件改列「後續延伸」，由對應的 Story 實作與驗收，[#21](https://github.com/cm4578/SE-2026/issues/21)、[#22](https://github.com/cm4578/SE-2026/issues/22) 不驗收，比照 [#18](https://github.com/cm4578/SE-2026/issues/18) 的作法。驗收條件的編號不變。
 
-[#21] 驗收條件 8（停權、刪除申請、已刪除帳號，或刊登不符合公開購買資格時拒絕下單）：由 [#29] 驗收條件 2、[#14] 驗收條件 3 和 4、[#30] 驗收條件 2 驗收。
-[#22] 驗收條件 3（買賣雙方查看爭議裁決結果）：由 [#36] 驗收條件 5 驗收。
-[#22] 驗收條件 5（取消後的清單與詳情顯示）：系統取消由 [#24] 驗收條件 3 驗收，手動取消由 [#27] 驗收條件 5 驗收。
+1. [#21](https://github.com/cm4578/SE-2026/issues/21) 驗收條件 8（停權、刪除申請、已刪除帳號，或刊登不符合公開購買資格時拒絕下單）：由 [#29](https://github.com/cm4578/SE-2026/issues/29) 驗收條件 2、[#14](https://github.com/cm4578/SE-2026/issues/14) 驗收條件 3 和 4、[#30](https://github.com/cm4578/SE-2026/issues/30) 驗收條件 2 驗收。
+2. [#22](https://github.com/cm4578/SE-2026/issues/22) 驗收條件 3（買賣雙方查看爭議裁決結果）：由 [#36](https://github.com/cm4578/SE-2026/issues/36) 驗收條件 5 驗收。
+3. [#22](https://github.com/cm4578/SE-2026/issues/22) 驗收條件 5（取消後的清單與詳情顯示）：系統取消由 [#24](https://github.com/cm4578/SE-2026/issues/24) 驗收條件 3 驗收，手動取消由 [#27](https://github.com/cm4578/SE-2026/issues/27) 驗收條件 5 驗收。
+
+PO 在 12/04 決定。改列哪幾條是 AI 提議，經 PO 採用。問題見 [Sprint 5 紀錄](https://github.com/cm4578/SE-2026/issues/61#issuecomment-7410733572) 的 Sprint Planning。
