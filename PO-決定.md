@@ -1030,3 +1030,14 @@ PO 採用 AI 建議。
 PO（`cm4578`）於 2026-12-10 決定。錯誤文案是 AI 提議，經 PO 採用。
 
 來源：[PR #71 的 PO 回覆](https://github.com/cm4578/SE-2026/pull/71#issuecomment-7578122992)。
+
+## 2026-12-10 PR #72 標記出貨審查
+
+### Q99 買家運送中的狀態說明與出貨確認對話框
+
+1. [#23](https://github.com/cm4578/SE-2026/issues/23) 買家在「運送中」時，訂單狀態卡只顯示狀態標籤，不加說明。賣家仍然顯示「已標記出貨，書正在寄送。」。
+2. 標記出貨的確認對話框照 Sprint 5 設計稿 README，用 Flowbite Modal，不改用瀏覽器內建的 `<dialog>`。
+
+PO（`cm4578`）於 2026-12-10 決定。第 1 點的文字由 AI 依 PO 的回答整理。
+
+來源：[PR #72 審查](https://github.com/cm4578/SE-2026/pull/72#pullrequestreview-6279797355)。
