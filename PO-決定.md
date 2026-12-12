@@ -1051,3 +1051,14 @@ PO（`cm4578`）於 2026-12-10 決定。第 1 點的文字由 AI 依 PO 的回�
 PO（`cm4578`）於 2026-12-11 決定。文字是 AI 提議，經 PO 採用；保留「看最新刊登」是 PO 決定。
 
 來源：[PR #73 審查](https://github.com/cm4578/SE-2026/pull/73#pullrequestreview-6293086714)。
+
+## 2026-12-12 PR #80 後台操作紀錄審查
+
+### Q101 後台帳號啟用停用也要留紀錄
+
+1. [#32](https://github.com/cm4578/SE-2026/issues/32) 後台修改帳號時切換「啟用」（`is_active`，控制能否登入）也要留紀錄。它和 [Q25](https://github.com/cm4578/SE-2026/wiki/PO-%E6%B1%BA%E5%AE%9A#q25-管理員的操作範圍) 的停權不同，所以在 [Q67](https://github.com/cm4578/SE-2026/wiki/PO-%E6%B1%BA%E5%AE%9A#q67-後台操作紀錄的驗收文字) 的八種操作之外，另列「停用帳號」「啟用帳號」兩種操作類型。欄位依 [Q27](https://github.com/cm4578/SE-2026/wiki/PO-%E6%B1%BA%E5%AE%9A#q27-後台操作紀錄)，前後狀態記「啟用」「停用」。
+2. #32 驗收條件 1 直接補上這兩種操作。
+
+PO（`cm4578`）於 2026-12-12 決定要留紀錄。兩種操作類型的名稱與第 2 點是 AI 提議，經 PO 採用。
+
+來源：[PR #80 審查](https://github.com/cm4578/SE-2026/pull/80#pullrequestreview-6312296408)。
